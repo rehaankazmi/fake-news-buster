@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 from typing import Literal
 
 import anthropic
@@ -28,7 +29,11 @@ def _track(resp) -> None:
 def client() -> anthropic.Anthropic:
     global _client
     if _client is None:
-        _client = anthropic.Anthropic(max_retries=4)
+        key = (os.environ.get("ANTHROPIC_API_KEY") or "").strip().strip('"').strip("'")
+        if os.environ.get("GITHUB_ACTIONS") and not key.startswith("sk-ant-api"):
+            log.error("ANTHROPIC_API_KEY doesn't look like an API key (they start with sk-ant-api). "
+                      "Create one at console.anthropic.com -> API keys.")
+        _client = anthropic.Anthropic(api_key=key or None, max_retries=4)
     return _client
 
 
