@@ -1,0 +1,42 @@
+# Sources the daily scan reads. Edit freely.
+#
+# YouTube sources: give the channel's @handle; the scanner looks up the channel id
+# once and caches it in data/channel_ids.json. If lookup fails, add `channel_id: UC...`.
+#   kind: politician  -> party / leader channels (speeches, rallies, pressers)
+#   kind: tv          -> TV news channels (debates, bulletins)
+#
+# Web sources: a listing page plus a regex for article links on it. These are
+# best guesses at each site's layout; check them on your first run (`python -m buster scan --dry-run`).
+
+youtube:
+  - { name: "BJP",                 handle: "@BJP",        kind: politician, party: BJP , channel_id: UCrwE8kVqtIUVUzKui2WVpuQ }
+  - { name: "Indian National Congress", handle: "@INCIndia",    kind: politician, party: INC , channel_id: UCc1rXv3vDvIGDA3lohUFnjg }
+  - { name: "Narendra Modi",       handle: "@NarendraModi",     kind: politician, party: BJP , channel_id: UC1NF71EwP41VdjAU1iXdLkw }
+  - { name: "Rahul Gandhi",        handle: "@RahulGandhi",      kind: politician, party: INC , channel_id: UC1DtEMePmr4O6F2do6BVl7A }
+  - { name: "AAP",                 handle: "@AamAadmiParty",    kind: politician, party: AAP , channel_id: UCguJ7EOi-qn4ygQW4TFeS2A }
+  - { name: "Republic World",      handle: "@RepublicWorld",    kind: tv , channel_id: UCwqusr8YDwM-3mEYTDeJHzw }
+  - { name: "Republic Bharat",     handle: "@RBharat",          kind: tv , channel_id: UCe0RnSJEEVdzDxMPay7gLww }
+  - { name: "Aaj Tak",             handle: "@aajtak",           kind: tv , channel_id: UCt4t-jeY85JegMlZ-E5UWtA }
+  - { name: "Times Now",           handle: "@TimesNow",         kind: tv , channel_id: UC6RJ7-PaXg6TIH2BzZfTV7w }
+  - { name: "Zee News",            handle: "@zeenews",          kind: tv , channel_id: UCIvaYmXn910QMdemBG3v1pQ }
+  - { name: "India Today",         handle: "@IndiaToday",       kind: tv , channel_id: UCYPvAwZP8pZhSMW8qs7cVCw }
+  - { name: "NDTV",                handle: "@NDTV",             kind: tv , channel_id: UCZFMm1mMw0F81Z37aaEzTUA }
+
+web:
+  - name: "BJP press releases"
+    kind: politician
+    party: BJP
+    list_url: "https://www.bjp.org/pressreleases"
+    link_pattern: "/pressreleases/"
+    enabled: true   # timed out from Claude's test server on 2026-12-19; check it on your first run
+  - name: "INC press releases"
+    kind: politician
+    party: INC
+    list_url: "https://inc.in/media/press-releases"
+    link_pattern: "/media/press-releases/"
+    enabled: true
+
+# Words that make a video more likely to hold checkable claims. The AI triage step
+# makes the final pick; these only break ties and help when triage is skipped.
+title_hints: [debate, speech, rally, sabha, address, press conference, "दंगल", "हल्ला बोल",
+              "भाषण", "रैली", "बहस", "संबोधन", "ताल ठोक के", "आर-पार", "LIVE"]

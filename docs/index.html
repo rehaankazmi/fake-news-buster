@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake News Buster</title>
+<meta name="claude:search" content="A mobile-friendly feed of daily fact-checks of claims from Indian political speeches and TV news debates. Readers filter by rating, source and date, open sources, jump to the video moment and share a card on WhatsApp. A scorecard tab shows false and misleading counts by speaker, channel, party or topic.">
+<meta name="description" content="Daily fact-checks of claims in Indian political speeches and TV debates.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Fake News Buster</h1>
+    <p class="tag">Daily fact-checks of claims made in Indian political speeches and TV debates.</p>
+    <nav class="tabs" role="tablist">
+      <button class="tab on" data-view="feed">Fact-checks</button>
+      <button class="tab" data-view="board">Scorecard</button>
+      <button class="tab" data-view="about">How it works</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="banner" class="banner" hidden></div>
+
+  <section id="view-feed">
+    <div class="stats" id="stats"></div>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search claims, speakers, channels…" aria-label="Search">
+      <select id="f-kind" aria-label="Source type">
+        <option value="">All sources</option>
+        <option value="politician">Politicians and parties</option>
+        <option value="tv">TV channels</option>
+        <option value="submitted">Submitted by you</option>
+      </select>
+      <select id="f-range" aria-label="Date range">
+        <option value="1">Today</option>
+        <option value="7" selected>Last 7 days</option>
+        <option value="30">Last 30 days</option>
+        <option value="0">All time</option>
+      </select>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div id="feed" class="feed"></div>
+  </section>
+
+  <section id="view-board" hidden>
+    <div class="filters">
+      <select id="b-group" aria-label="Group by">
+        <option value="speaker">By speaker</option>
+        <option value="source_name">By channel</option>
+        <option value="speaker_party">By party</option>
+        <option value="topic">By topic</option>
+      </select>
+      <select id="b-range" aria-label="Date range">
+        <option value="7">Last 7 days</option>
+        <option value="30" selected>Last 30 days</option>
+        <option value="0">All time</option>
+      </select>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div id="board"></div>
+    <p class="note">Counts only cover claims this app picked to check, so they show patterns, not a complete record. Speaker names in TV debates are inferred from the transcript; use the timestamp link to confirm.</p>
+  </section>
+
+  <section id="view-about" hidden class="about">
+    <h2>How it works</h2>
+    <ol>
+      <li><b>Scan.</b> Every morning the app reads new videos from party and leader YouTube channels, party press releases, and national TV news channels.</li>
+      <li><b>Pick.</b> An AI step picks the speeches, debates and press conferences most likely to contain factual claims, spread across parties and channels.</li>
+      <li><b>Listen.</b> It reads each video's transcript (Hindi, English and other Indian languages) and pulls out specific, checkable claims, with a timestamp so you can watch the moment yourself.</li>
+      <li><b>Check.</b> Each claim is researched on the web, preferring official data (MoSPI, RBI, PIB, Census, NFHS, NCRB, Parliament answers) and existing work by established fact-checkers.</li>
+      <li><b>Rate.</b> Every claim gets one of five ratings with a short explanation and its sources.</li>
+    </ol>
+    <h3>Ratings</h3>
+    <div id="about-ratings"></div>
+    <h3>Limits</h3>
+    <p>This is an early prototype. Checks are produced by AI and can be wrong; always read the sources before sharing. Auto-captions can mishear words, and speakers in debates are inferred from context. The same standard is applied to every party and channel.</p>
+  </section>
+</main>
+
+<footer class="wrap foot" id="foot"></footer>
+<script src="app.js"></script>
+</body>
+</html>
