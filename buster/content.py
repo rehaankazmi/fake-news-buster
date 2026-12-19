@@ -8,6 +8,7 @@ from urllib.parse import parse_qs, urlparse
 import requests
 from bs4 import BeautifulSoup
 from youtube_transcript_api import YouTubeTranscriptApi
+from youtube_transcript_api._errors import RequestBlocked
 from youtube_transcript_api.proxies import GenericProxyConfig, WebshareProxyConfig
 
 from .config import settings
@@ -41,6 +42,10 @@ def video_transcript(video_id: str) -> tuple[str, str] | None:
         except Exception:
             t = next(iter(tlist))
         fetched = t.fetch()
+    except RequestBlocked:
+        log.warning("YouTube blocked the transcript request for %s. Set WEBSHARE_PROXY_USERNAME/PASSWORD "
+                    "(see README) or run the scan from a home connection.", video_id)
+        return None
     except Exception as e:  # library raises many specific types; any failure means "no transcript"
         log.warning("No transcript for %s: %s", video_id, type(e).__name__)
         return None

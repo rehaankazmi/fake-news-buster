@@ -89,11 +89,13 @@ def run_daily(dry_run: bool = False) -> dict:
         for c in cands:
             print(f'{c["idx"]:3d} [{c["kind"]:10s}] {c["source"]:25s} {c["title"][:90]}')
         return totals
-    picks = llm.triage(cands, settings.max_items_per_run) if cands else []
+    # Pick extra candidates: some videos have no captions or are blocked, so we move down the list
+    # until max_items_per_run items have actually been analysed.
+    picks = llm.triage(cands, settings.max_items_per_run * 3) if cands else []
     totals["picked"] = len(picks)
     checks_left = settings.max_checks_per_run
     for idx in picks:
-        if checks_left <= 0:
+        if checks_left <= 0 or totals["analysed"] >= settings.max_items_per_run:
             break
         try:
             checks_left -= process_item(store, items[idx], settings.max_claims_per_item, checks_left, totals)

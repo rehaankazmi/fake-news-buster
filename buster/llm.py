@@ -30,9 +30,6 @@ def client() -> anthropic.Anthropic:
     global _client
     if _client is None:
         key = (os.environ.get("ANTHROPIC_API_KEY") or "").strip().strip('"').strip("'")
-        if os.environ.get("GITHUB_ACTIONS") and not key.startswith("sk-ant-api"):
-            log.error("ANTHROPIC_API_KEY doesn't look like an API key (they start with sk-ant-api). "
-                      "Create one at console.anthropic.com -> API keys.")
         _client = anthropic.Anthropic(api_key=key or None, max_retries=4)
     return _client
 
@@ -54,7 +51,7 @@ Pick the items most likely to contain specific, checkable factual claims made by
 national TV: speeches, rallies, press conferences, parliament speeches, prime-time debates, interviews.
 Prefer full-length speeches and debates over clips, trailers, horoscope, sports, entertainment,
 weather or crime-scene reports. Spread picks across parties and channels so no side is over-represented.
-Never pick more than the number you are asked for."""
+Never pick more than the number you are asked for. List picks best first."""
 
 
 def triage(candidates: list[dict], limit: int) -> list[int]:
