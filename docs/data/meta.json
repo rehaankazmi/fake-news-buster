@@ -1,20 +1,20 @@
 {
  "last_run": {
-  "started": "2026-12-23T01:39:50+00:00",
-  "discovered": 90,
+  "started": "2026-12-24T01:40:05+00:00",
+  "discovered": 84,
   "picked": 18,
   "analysed": 2,
   "no_content": 16,
   "checked": 0,
   "repeats": 0,
-  "finished": "2026-12-23T01:40:17+00:00",
+  "finished": "2026-12-24T01:40:30+00:00",
   "usage": {
-   "input_tokens": 19950,
-   "output_tokens": 886,
+   "input_tokens": 19490,
+   "output_tokens": 793,
    "searches": 0
   },
-  "est_cost_usd": 0.0975
+  "est_cost_usd": 0.0938
  },
  "total_claims": 0,
- "updated": "2026-12-23T01:40:17+00:00"
+ "updated": "2026-12-24T01:40:30+00:00"
 }
