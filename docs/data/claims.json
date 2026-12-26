@@ -1,1 +1,188 @@
-[]
+[
+ {
+  "item_id": "yt:20cDXbJI63Y",
+  "source_name": "BJP",
+  "source_kind": "politician",
+  "channel_party": "BJP",
+  "title": "LIVE: Shri JP Nadda Addresses Party Karyakartas at Good Governance Day Programme in Bengaluru",
+  "url": "https://www.youtube.com/watch?v=20cDXbJI63Y",
+  "video_id": "20cDXbJI63Y",
+  "timestamp": "27:37",
+  "watch_url": "https://www.youtube.com/watch?v=20cDXbJI63Y&t=1654s",
+  "published": "2026-12-25T13:47:16+00:00",
+  "speaker": "JP Nadda",
+  "speaker_role": "Union Minister of Health and Family Welfare",
+  "speaker_party": "BJP",
+  "quote_original": "126 जिले नक्सल प्रभावित थे और अब नक्सल प्रभावित क्षेत्र शून्य हैं, एक भी जिला नहीं बचा है।",
+  "claim_en": "JP Nadda claimed that 126 districts in India were Naxal-affected and that there are now zero Naxal-affected districts.",
+  "topic": "security",
+  "check_worthiness": 4,
+  "language": "Hindi",
+  "item_summary": "Union Health Minister JP Nadda, speaking at a Good Governance Day event in Bengaluru on Atal Bihari Vajpayee's birth anniversary, contrasted 'good governance' under Vajpayee and Modi with what he called the 'dark period' of UPA rule (2004-14). He cited cyclone evacuations, the COVID response and vaccination, Naxalism, DBT savings, GST, PM Awas Yojana housing, free food grains, poverty reduction and human development rankings.",
+  "verdict": "true",
+  "confidence": "high",
+  "headline": "True: Home Ministry data shows Naxal-affected districts fell from 126 to zero by March–April 2026.",
+  "explanation": "A PIB release from the Ministry of Home Affairs gives the official count of Naxal-affected districts: 126 at first, then 90 in April 2018, 70 in July 2021, 38 in April 2024, 8 in December 2025 and \"zero\" in March/April 2026. It says that \"at present, no district is categorized as LWE affected.\" Amit Shah told Parliament on 30 March 2026 that India was Naxal-free, and the MHA then told nine states that no district was in the LWE category anymore. The government repeated this in Parliament in July 2026, and PM Modi said the same in October 2026. One point of context: \"zero\" refers to the official classification. The Centre still keeps 37 former LWE districts in a \"Legacy & Thrust\" category for continued security and development support, so it is still paying attention to these areas.",
+  "what_is_true": "The official MHA figures match the claim: 126 districts, falling to zero in March–April 2026. Separately, 37 former districts are kept in a \"Legacy & Thrust\" category for continued support.",
+  "sources": [
+   {
+    "title": "Status of Naxalism in the Country (Press Release)",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291043&reg=48&lang=1",
+    "publisher": "PIB / Ministry of Home Affairs"
+   },
+   {
+    "title": "Naxalism Eradicated After Six Decades: Govt",
+    "url": "https://globalgovernancenews.com/naxalism-eradicated-after-six-decades-govt/",
+    "publisher": "Global Governance News"
+   },
+   {
+    "title": "The Challenges of Sustaining Peace in India's Former Red Zones",
+    "url": "https://ipcs.org/comm_select.php?articleNo=5911",
+    "publisher": "IPCS"
+   },
+   {
+    "title": "India Becomes Naxal-Free: No LWE-Affected Districts, Says MHA",
+    "url": "https://defence.newsd.in/india/india-becomes-naxal-free-no-lwe-affected-districts-says-mha",
+    "publisher": "Newsd"
+   },
+   {
+    "title": "'No Naxal-affected district left': PM Modi at Ekta Diwas event",
+    "url": "https://www.thehawk.in/news/india/no-naxal-affected-district-left-pm-modi-at-ekta-diwas-event",
+    "publisher": "The Hawk (IANS)"
+   },
+   {
+    "title": "Red corridor",
+    "url": "https://en.wikipedia.org/wiki/Red_corridor",
+    "publisher": "Wikipedia"
+   }
+  ],
+  "prior_fact_checks": [],
+  "id": "c2612262a4a00",
+  "checked_at": "2026-12-26T01:35:36+00:00",
+  "mentions": []
+ },
+ {
+  "item_id": "yt:20cDXbJI63Y",
+  "source_name": "BJP",
+  "source_kind": "politician",
+  "channel_party": "BJP",
+  "title": "LIVE: Shri JP Nadda Addresses Party Karyakartas at Good Governance Day Programme in Bengaluru",
+  "url": "https://www.youtube.com/watch?v=20cDXbJI63Y",
+  "video_id": "20cDXbJI63Y",
+  "timestamp": "35:31",
+  "watch_url": "https://www.youtube.com/watch?v=20cDXbJI63Y&t=2128s",
+  "published": "2026-12-25T13:47:16+00:00",
+  "speaker": "JP Nadda",
+  "speaker_role": "Union Minister of Health and Family Welfare",
+  "speaker_party": "BJP",
+  "quote_original": "यूएनडीपी की रिपोर्ट... कहती है कि पहली बार हम मध्यम मानव विकास सूचकांक से उच्च मानव विकास सूचकांक में आए हैं।",
+  "claim_en": "JP Nadda claimed that a UNDP report says India has, for the first time, moved from the medium human development category to the high human development category.",
+  "topic": "economy",
+  "check_worthiness": 5,
+  "language": "Hindi",
+  "item_summary": "Union Health Minister JP Nadda, speaking at a Good Governance Day event in Bengaluru on Atal Bihari Vajpayee's birth anniversary, contrasted 'good governance' under Vajpayee and Modi with what he called the 'dark period' of UPA rule (2004-14). He cited cyclone evacuations, the COVID response and vaccination, Naxalism, DBT savings, GST, PM Awas Yojana housing, free food grains, poverty reduction and human development rankings.",
+  "verdict": "true",
+  "confidence": "high",
+  "headline": "True: UNDP's 2026 Human Development Report put India in the \"high\" category for the first time.",
+  "explanation": "UNDP released its Human Development Report 2026 in early December 2026. It gave India an HDI value of 0.700 for 2025, ranking it 127th of 193 countries. That score is exactly the lowest score that counts as \"high\" human development. Several outlets reported this, including ANI, ThePrint, Millennium Post and the public broadcaster DD News. They say this is the first time India has been in the high category, after about two decades in the medium category. Earlier reports, such as the 2025 edition, did place India in the medium category, but Nadda's statement refers to the newer 2026 report and is accurate. The only nuance is that India only just crossed the line: its score went from 0.699 to 0.700.",
+  "what_is_true": "In the UNDP Human Development Report 2026, India's HDI is 0.700, ranking it 127th of 193 countries. That is exactly the lowest score for the \"high\" category, and it is India's first time in that category.",
+  "sources": [
+   {
+    "title": "India Enters High Human Development Category for the first time: Understanding the UNDP report and its significance",
+    "url": "https://ddnews.gov.in/en/india-enters-high-human-development-category-for-the-first-time-understanding-the-undp-report-and-its-significance/",
+    "publisher": "DD News"
+   },
+   {
+    "title": "India enters High Human Development club for first time, ranks 127th in UNDP's 2026 report",
+    "url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/",
+    "publisher": "ThePrint"
+   },
+   {
+    "title": "India enters high human development category for first time with HDI score of 0.700: UNDP report 2026",
+    "url": "https://aninews.in/news/national/general-news/india-enters-high-human-development-category-for-first-time-with-hdi-score-of-0700-undp-report-202620261202155510/",
+    "publisher": "ANI"
+   },
+   {
+    "title": "India enters high human development category of UNDP for the first time",
+    "url": "https://www.millenniumpost.in/nation/india-enters-high-human-development-category-of-undp-for-the-first-time-685293",
+    "publisher": "Millennium Post"
+   },
+   {
+    "title": "India enters high human development category for first time, ranks 127th in UNDP report",
+    "url": "https://madhyamamonline.com/india/india-enters-high-human-development-category-for-first-time-ranks-127th-in-undp-report-1577712",
+    "publisher": "Madhyamam"
+   },
+   {
+    "title": "India's progress towards vision of Viksit Bharat finding reflection in global reports: Nadda on UNDP report",
+    "url": "https://www.dailyexcelsior.com/indias-progress-towards-vision-of-viksit-bharat-finding-reflection-in-global-reports-nadda-on-undp-report",
+    "publisher": "Daily Excelsior"
+   }
+  ],
+  "prior_fact_checks": [],
+  "id": "c26122620472a",
+  "checked_at": "2026-12-26T01:35:06+00:00",
+  "mentions": []
+ },
+ {
+  "item_id": "yt:20cDXbJI63Y",
+  "source_name": "BJP",
+  "source_kind": "politician",
+  "channel_party": "BJP",
+  "title": "LIVE: Shri JP Nadda Addresses Party Karyakartas at Good Governance Day Programme in Bengaluru",
+  "url": "https://www.youtube.com/watch?v=20cDXbJI63Y",
+  "video_id": "20cDXbJI63Y",
+  "timestamp": "35:01",
+  "watch_url": "https://www.youtube.com/watch?v=20cDXbJI63Y&t=2098s",
+  "published": "2026-12-25T13:47:16+00:00",
+  "speaker": "JP Nadda",
+  "speaker_role": "Union Minister of Health and Family Welfare",
+  "speaker_party": "BJP",
+  "quote_original": "10 वर्षों की छोटी अवधि में, 50 करोड़ लोग गरीबी रेखा से बाहर आ गए हैं और यह मैं नहीं, विश्व बैंक कह रहा है। 30 करोड़ से अधिक लोग अत्यधिक गरीबी से बाहर आए हैं। अत्यधिक गरीबी 27%से घटकर 2.6%रह गई है।",
+  "claim_en": "JP Nadda claimed that, according to the World Bank, 50 crore people in India came out of poverty in the last 10 years, more than 30 crore came out of extreme poverty, and extreme poverty fell from 27% to 2.6%.",
+  "topic": "economy",
+  "check_worthiness": 5,
+  "language": "Hindi",
+  "item_summary": "Union Health Minister JP Nadda, speaking at a Good Governance Day event in Bengaluru on Atal Bihari Vajpayee's birth anniversary, contrasted 'good governance' under Vajpayee and Modi with what he called the 'dark period' of UPA rule (2004-14). He cited cyclone evacuations, the COVID response and vaccination, Naxalism, DBT savings, GST, PM Awas Yojana housing, free food grains, poverty reduction and human development rankings.",
+  "verdict": "mostly_true",
+  "confidence": "high",
+  "headline": "Nadda's figures match the World Bank's October 2026 India brief, but they cover about 12 years from 2011-12, not 10.",
+  "explanation": "The World Bank's India Poverty and Equity Brief (October 2026) estimates that 49.6 crore people moved above its lower-middle-income poverty line ($4.20 a day) between 2011-12 and 2023-24. Over the same period, extreme poverty ($3 a day, 2021 PPP) fell from 27.1% to 2.6%, and PIB puts the number lifted out of extreme poverty at about 30.7 crore. So the numbers Nadda attributed to the World Bank are accurate. But the period is about 12 years and starts in 2011-12, before the current government took office, so \"10 years\" is off. Also, the \"50 crore\" refers to the higher $4.20 line, not the extreme poverty line. Some economists have questioned how comparable the survey data are. The older figures of 5.3% (for 2022-23) and 25 crore (NITI Aayog's multidimensional poverty measure) come from different reports or measures, so they don't contradict this claim.",
+  "what_is_true": "World Bank (October 2026): 49.6 crore people crossed the $4.20/day poverty line between 2011-12 and 2023-24, and about 30.7 crore left extreme poverty. Extreme poverty ($3/day) fell from 27.1% to 2.6%. That is roughly 12 years, not 10.",
+  "sources": [
+   {
+    "title": "India's Progress towards Poverty Reduction and Inclusive Growth",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151240&reg=3&lang=1",
+    "publisher": "PIB"
+   },
+   {
+    "title": "India records one of the fastest poverty declines in the world, poverty down from 27.1% to 2.6%: World Bank",
+    "url": "https://aninews.in/news/business/india-records-one-of-the-fastest-poverty-declines-in-the-world-poverty-down-from-271-to-26-world-bank20261030093513/",
+    "publisher": "ANI"
+   },
+   {
+    "title": "World Bank's India Poverty and Equity Brief",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-banks-india-poverty-and-equity-brief",
+    "publisher": "Drishti IAS"
+   },
+   {
+    "title": "World Bank's India poverty numbers rest on questionable statistics",
+    "url": "https://www.policycircle.org/economy/world-bank-india-poverty-report/",
+    "publisher": "Policy Circle"
+   },
+   {
+    "title": "Did 50 crore Indians really escape poverty?",
+    "url": "https://thedailybrief.zerodha.com/p/did-50-crore-indians-really-escape",
+    "publisher": "Zerodha Daily Brief"
+   },
+   {
+    "title": "Press Release - JP Nadda at the Chennai Citizens Forum Dialogue",
+    "url": "https://www.bjp.org/pressreleases/press-release-honble-union-minister-shri-jp-nadda-chennai-citizens-forum-dialogue-chennai-tamil-nadu",
+    "publisher": "BJP"
+   }
+  ],
+  "prior_fact_checks": [],
+  "id": "c261226d3ae2f",
+  "checked_at": "2026-12-26T01:34:44+00:00",
+  "mentions": []
+ }
+]
